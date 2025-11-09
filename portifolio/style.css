@@ -1,0 +1,218 @@
+:root {
+    --bg-color: #ffffff;
+    --text-color: #000000;
+    --header-bg: linear-gradient(90deg, #134098 0%, #050915 100%);
+    --footer-bg: #f0f0f0;
+    --link-color: #007bff;
+    --btn-bg: linear-gradient(90deg, #4169e1 0%, #27408b 100%);
+    --btn-text: #ffffff;
+}
+
+body {
+    font-family: 'Coco Gothic', Arial, sans-serif;
+    margin: 20;
+    padding: 20;
+    line-height: 2.6;
+    color: var(--text-color);
+    background: var(--bg-color);
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.dark-mode {
+    --bg-color: #121212;
+    --text-color: #ffffff;
+    --header-bg: #1e1e1e;
+    --footer-bg: #1e1e1e;
+    --link-color: #bb86fc;
+    --btn-bg: #bb86fc;
+    --btn-text: #000000;
+}
+
+
+header {
+    background: var(--header-bg);
+    color: var(--text-color);
+    padding: 2rem 1rem 1rem;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0 2px 8px rgba(65,105,225,0.1);
+}
+
+nav a {
+    color: var(--text-color);
+    margin: 0 1rem;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+
+#theme-toggle {
+    background: var(--btn-bg);
+    color: var(--btn-text);
+    border: none;
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+    border-radius: 4px;
+    margin-top: 1rem;
+    font-weight: 500;
+    box-shadow: 0 2px 8px rgba(65,105,225,0.15);
+    transition: opacity 0.3s;
+}
+
+#theme-toggle:hover {
+    opacity: 0.85;
+}
+
+
+.home-impact {
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: var(--bg-color);
+    color: var(--text-color);
+}
+
+.home-title {
+    font-size: 2.8rem;
+    font-weight: 700;
+    margin-bottom: 2rem;
+}
+
+.home-highlight {
+    font-size: 1.3rem;
+    margin-bottom: 2rem;
+}
+
+.home-btn {
+    background: var(--btn-bg);
+    color: var(--btn-text);
+    padding: 0.75rem 1.5rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+.home-btn:hover {
+    opacity: 0.85;
+}
+
+
+footer {
+    background: var(--footer-bg);
+    color: var(--text-color);
+    text-align: center;
+    padding: 1.5rem 1rem;
+    margin-top: 2rem;
+    box-shadow: 0 -2px 8px rgba(65,105,225,0.08);
+}
+
+
+@media (max-width: 600px) {
+    header { padding: 1rem 0.5rem; }
+    main { padding: 1rem; }
+}
+
+.eg {
+  display: block;
+  margin-left:0;
+  margin-right: auto;
+}
+
+.eu {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 400px;
+  
+}
+
+.about-main {
+    max-width: 800px;
+    position: center;
+    margin: 2rem auto;
+    padding: 2rem 1rem;
+    background: var(--bg-color);
+    color: var(--text-color);
+    box-shadow: 0 2px 12px rgba(65,105,225,0.1);
+    border-radius: 8px;
+    text-justify: center
+    ;
+}
+
+.texto-skills {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+
+.skills-columns {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin: 2rem auto;
+    padding: 2rem 1rem;
+     position: center;
+}
+
+.projects-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+    margin: 2rem auto;
+    padding: 2rem 1rem;
+    max-width: 1000px;
+
+}
+.d {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+.p {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+.contact-form {
+    display: flex;
+
+    flex-direction: column;
+    max-width: 400px;
+    margin: 01 auto;
+    position: center;
+}
+.contact-form
+    input, textarea {line-height:;
+        margin-bottom: 1rem;
+        padding: 1rem;
+        border: 2px solid #ccc;
+        border-radius: 2px;
+        font-size: 2rem;
+        position: center;
+    }
+      
+    form {
+    margin: 1rem auto;
+    max-width: 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.photo {
+    width: 100px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 1rem;
+}

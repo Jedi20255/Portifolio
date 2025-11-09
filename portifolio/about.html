@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Your Name</title>
+   <link rel="stylesheet" href="style.css">
+   <script src="script.js" defer></script>
+    
+</head>
+<body>
+    <header>
+        <h1>DANIEL PALHARES</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">Sobre</a>
+            <a href="skills.html">Habilidades</a>
+            <a href="projects.html">Projetos</a>
+            <a href="contact.html">Contato</a>
+        </nav>
+        <button id="theme-toggle" title="Toggle Dark Mode">Dark Mode</button>
+    </header>
+    
+    <main class="about-main">
+    <h2>Sobre mim</h2>
+    <p>Tenho 17 anos, sou estudante do ensino médio, e estou no 2º ano, cursando - Técnico em Informática no Colégio COTEMIG.
+Tenho experiência com MySQL e C#, além de conhecimentos básicos em Lua.
+ No meu tempo livre, meu principal hobby é jogar — é onde encontro inspiração e novas ideias.
+Tenho interesse em seguir carreira como animador, unindo criatividade e tecnologia para dar vida a personagens e histórias.
+</p>
+    <img class="eu" src="foto.jpg" alt="Your Photo" class="about-photo">
+</main>
+    
+    <footer>
+        <p>Contato: danielzaopalhares@gmail.com | Telefone: (31) 9 9717-3031| <a href="https://github.com/yourusername">GitHub</a></p>
+        <p>&copy; 2025 Daniel Palhares</p>
+    </footer>
+    
+    
+    <script>   
+       const toggleButton = document.getElementById('theme-toggle');
+        const body = document.body;
+        
+        if (localStorage.getItem('theme') === 'dark') {
+            body.classList.add('dark-mode');
+            toggleButton.textContent = 'Light Mode';
+        }
+        
+        toggleButton.addEventListener('click', () => {
+            body.classList.toggle('dark-mode');
+            const isDark = body.classList.contains('dark-mode');
+            toggleButton.textContent = isDark ? 'Light Mode' : 'Dark Mode';
+            localStorage.setItem('theme', isDark ? 'dark' : 'light');
+        }); </script>
+</body>
+</html>
